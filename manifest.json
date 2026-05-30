@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-issues-sync",
+  "name": "Issues Sync",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Sync GitHub and GitLab issues with comments to your Obsidian vault",
+  "author": "",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
